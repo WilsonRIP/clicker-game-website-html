@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clicker Game</title>
+    <meta name="theme-color" content="#0b0f19" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">★</div>
+        <h1 class="title">Clicker Game</h1>
+      </div>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">Theme</button>
+      </div>
+    </header>
+
+    <section class="stats" role="status" aria-live="polite">
+      <div class="stat"><span class="label">Coins</span><span id="coinsText" class="value">0</span></div>
+      <div class="stat"><span class="label">Per Click</span><span id="perClickText" class="value">1</span></div>
+      <div class="stat"><span class="label">Per Second</span><span id="perSecondText" class="value">0</span></div>
+    </section>
+
+    <main class="container">
+      <section class="play">
+        <button id="bigClickButton" class="big-button" aria-label="Collect coins">Click</button>
+        <div class="progress-wrap">
+          <div class="progress" id="clickProgress"></div>
+        </div>
+      </section>
+
+      <section class="shop" aria-labelledby="shopHeading">
+        <h2 id="shopHeading">Shop</h2>
+        <div class="shop-list" id="shopList" role="list"></div>
+      </section>
+    </main>
+
+    <section class="controls">
+      <button id="saveNow" class="btn">Save Now</button>
+      <button id="exportSave" class="btn">Export</button>
+      <label class="file-input btn">
+        <input id="importSave" type="file" accept="application/json" />
+        Import
+      </label>
+      <button id="resetGame" class="btn btn-danger">Reset</button>
+    </section>
+
+    <div id="toastContainer" class="toasts" aria-live="polite" aria-atomic="true"></div>
+
+    <script defer src="./scripts.js"></script>
+  </body>
+  </html>
+
